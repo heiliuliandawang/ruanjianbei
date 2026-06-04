@@ -76,3 +76,4 @@ npm run dev
 - Next.js：MIT License
 - FastAPI：MIT License
 - 科大讯飞星火大模型：依据讯飞开放平台服务协议使用
+# ruanjianbei
